@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agence de Voyage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./voyage.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="fas fa-plane me-2"></i>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#circuits">Circuits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Explorez le Monde avec Nous</h1>
+            <p class="lead mb-4">Découvrez des destinations incroyables à des prix exceptionnels</p>
+            <a href="#destinations" class="btn btn-primary btn-lg px-4">Nos Destinations</a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Nos Destinations Populaires</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card destination-card">
+                        <img src="https://th.bing.com/th/id/OIP.e2e8kTD2gi0xAv8Qer7k5gHaEK?w=321&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Dakar">
+                        <div class="card-body">
+                            <h5 class="card-title">Dakar, Sénegal</h5>
+                            <p class="card-text">Découvrez la ville de l'amour avec ses monuments emblématiques et sa
+                                cuisine délicieuse.</p>
+                            <a href="#" class="btn btn-outline-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card destination-card">
+                        <img src="https://th.bing.com/th/id/OIP.VfXfCpmrcUAweRMVrmXu3QHaEK?w=312&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Accra">
+                        <div class="card-body">
+                            <h5 class="card-title">Accra, Ghana</h5>
+                            <p class="card-text">Explorez la fusion unique de tradition et de modernité dans cette
+                                métropole vibrante.</p>
+                            <a href="#" class="btn btn-outline-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card destination-card">
+                        <img src="https://th.bing.com/th/id/OIP.WUXJQiUfmnEkQrorxQ52fAHaFl?w=255&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Bamako">
+                        <div class="card-body">
+                            <h5 class="card-title">Bamako, Mali</h5>
+                            <p class="card-text">Vivez l'énergie incomparable de la ville qui ne dort jamais.</p>
+                            <a href="#" class="btn btn-outline-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Circuits Section -->
+    <section id="circuits" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nos Circuits Organisés</h2>
+            <div class="accordion" id="circuitsAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne">
+                            Tour d'Afrique en 15 jours
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#circuitsAccordion">
+                        <div class="accordion-body">
+                            <p>Découvrez les capitales Africaines en un seul voyage : Bamako, Accra, Abidjan, Douala
+                                et bien plus encore.</p>
+                            <a href="#" class="btn btn-primary">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo">
+                            Aventure en Afrique de L'Ouest
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#circuitsAccordion">
+                        <div class="accordion-body">
+                            <p>Explorez les piramides d'Egypte, les plages de Thaïlande et la baie d'Halong au Vietnam.
+                            </p>
+                            <a href="#" class="btn btn-primary">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree">
+                            Safari en Afrique
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#circuitsAccordion">
+                        <div class="accordion-body">
+                            <p>Vivez une expérience unique avec les Big Five dans les réserves naturelles d'Afrique du
+                                Sud et du Kenya.</p>
+                            <a href="#" class="btn btn-primary">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Contactez-Nous</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="destination" class="form-label">Destination d'intérêt</label>
+                            <select class="form-select" id="destination">
+                                <option selected>Choisissez une destination</option>
+                                <option>Europe</option>
+                                <option>Asie</option>
+                                <option>Amérique</option>
+                                <option>Afrique</option>
+                                <option>Océanie</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Votre message</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">Envoyer</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2023 VoyagePlus. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+  
+</body>
+
+</html>
